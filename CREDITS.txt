@@ -1,0 +1,22 @@
+HOROLOGY - photo credits
+All photos are free to use under the Pexels License (https://www.pexels.com/license/):
+free for personal and commercial use, no attribution required, but credited here.
+Not allowed under that license: selling unaltered copies, or implying endorsement by the people or brands shown.
+Several watches show real third-party brand names on their dials. The HOROLOGY brands in this site are fictional.
+Photos were resized and converted to WebP. Source page: https://www.pexels.com/photo/<slug>-<ID>/ (ID below).
+
+assets/images/watches/regent-ivory.webp   Pexels 36475260  Suhas Hanjar
+assets/images/watches/regent-noir.webp    Pexels 39620102  Alan Wang
+assets/images/watches/skeleton-grand.webp Pexels 39620398  Alan Wang
+assets/images/watches/altimar-200.webp    Pexels 39640449  Alan Wang
+assets/images/watches/altimar-deep.webp   Pexels 30508189  Ninety Seven Years
+assets/images/watches/corsa-gt.webp       Pexels 592815    Alex Carollo
+assets/images/watches/fjord-slim.webp     Pexels 33524465  Brunxs
+assets/images/watches/fjord-night.webp    Pexels 6860977   Ethan Harvey
+assets/images/watches/fjord-solar.webp    Pexels 36617472  Nguyen Tien Thinh
+assets/images/hero/hero.webp              Pexels 36450789  atelierbyvineeth
+assets/images/brands/valcourt.webp        Pexels 36475260  Suhas Hanjar (same photo as Regent Ivory)
+assets/images/brands/aurelian.webp        Pexels 34186690  Rudra Gupta
+assets/images/brands/nordhavn.webp        Pexels 30838491  Erik Mclean
+assets/images/craft/watchmaker.webp       Pexels 8327880   Tima Miroshnichenko
+assets/images/craft/boutique.webp         Pexels 37547216  Parth Patel
